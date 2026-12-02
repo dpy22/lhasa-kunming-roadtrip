@@ -20,7 +20,7 @@ function revealDay(hash) {
 
   const phase = day.closest("[data-phase]");
   if (phase.hidden) setFilter(phase.dataset.phase);
-  day.querySelector("details").open = true;
+  day.querySelector(".day-logistics").open = true;
 }
 
 filters.hidden = false;
@@ -28,7 +28,7 @@ for (const button of filterButtons) {
   button.addEventListener("click", () => setFilter(button.dataset.filter));
 }
 
-for (const link of document.querySelectorAll(".route-line a")) {
+for (const link of document.querySelectorAll('a[href^="#d-"]')) {
   link.addEventListener("click", () => revealDay(link.hash));
 }
 window.addEventListener("hashchange", () => revealDay(window.location.hash));

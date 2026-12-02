@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="拉萨到昆明的冬季自驾路书。逐日行程、墨脱通行安排、丽江留宿与南涧、曲靖见面时间。">
-  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="拉萨到昆明的自驾路线、逐日车程、沿途景点和住宿安排。">
+  <meta name="theme-color" content="#f7f6ef">
   <title>拉萨到昆明｜滇藏自驾路书</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -44,10 +44,8 @@
       <div class="hero-content">
         <h1 id="trip-title" aria-label="拉萨到昆明">拉萨<span class="hero-line" aria-hidden="true"></span>昆明</h1>
         <p class="hero-dates"><time datetime="2026-12-29">2026.12.29</time><span aria-hidden="true"> / </span><span class="sr-only">至</span><time datetime="2027-01-10">2027.01.10</time></p>
-        <p class="hero-description">在墨脱和丽江过夜，到南涧和曲靖见朋友。</p>
-        <a class="primary-link" href="#itinerary">查看行程</a>
+        <a class="primary-link" href="#itinerary">逐日行程</a>
       </div>
-      <span class="hero-caption">雪山公路示意图</span>
     </section>
 
     <section id="route" class="overview" aria-labelledby="route-title">
@@ -63,6 +61,8 @@
         <li class="endpoint"><a href="#d-1229"><time datetime="2026-12-29">12.29</time><span>拉萨</span></a></li>
         <li><a href="#d-1229"><time datetime="2026-12-29">12.29</time><span>林芝</span></a></li>
         <li class="controlled"><a href="#d-1230"><time datetime="2026-12-30">12.30</time><span>墨脱</span></a></li>
+        <li><a href="#d-1231"><time datetime="2026-12-31">12.31</time><span>波密</span></a></li>
+        <li><a href="#d-0104"><time datetime="2027-01-04">01.04</time><span>香格里拉</span></a></li>
         <li><a href="#d-0105"><time datetime="2027-01-05">01.05</time><span>丽江</span></a></li>
         <li><a href="#d-0106"><time datetime="2027-01-06">01.06</time><span>大理</span></a></li>
         <li><a href="#d-0107"><time datetime="2027-01-07">01.07</time><span>芒市</span></a></li>
@@ -70,15 +70,33 @@
         <li class="visit"><a href="#d-0109"><time datetime="2027-01-09">01.09</time><span>曲靖</span></a></li>
         <li class="endpoint"><a href="#d-0110"><time datetime="2027-01-10">01.10</time><span>昆明</span></a></li>
       </ol>
-      <p class="route-note">从波密往返墨脱，经盐井入滇。大理向西去芒市，再经南涧东返曲靖和昆明。</p>
+    </section>
+
+    <section class="highlights" aria-labelledby="highlights-title">
+      <h2 id="highlights-title">沿途看点</h2>
+      <div class="highlight-grid">
+        <a class="highlight highlight-ranwu" href="#d-0101">
+          <img src="assets/ranwu.webp" alt="" loading="lazy" decoding="async">
+          <span class="highlight-label"><time datetime="2027-01-01">01.01 · 八宿</time><strong>然乌湖</strong></span>
+        </a>
+        <a class="highlight highlight-meili" href="#d-0104">
+          <img src="assets/meili.webp" alt="" loading="lazy" decoding="async">
+          <span class="highlight-label"><time datetime="2027-01-04">01.04 · 德钦</time><strong>梅里雪山</strong></span>
+        </a>
+        <a class="highlight highlight-lijiang" href="#d-0105">
+          <img src="assets/lijiang.webp" alt="" loading="lazy" decoding="async">
+          <span class="highlight-label"><time datetime="2027-01-05">01.05 · 丽江</time><strong>大研古城</strong></span>
+        </a>
+        <a class="highlight highlight-erhai" href="#d-0106">
+          <img src="assets/erhai.webp" alt="" loading="lazy" decoding="async">
+          <span class="highlight-label"><time datetime="2027-01-06">01.06 · 大理</time><strong>洱海</strong></span>
+        </a>
+      </div>
     </section>
 
     <section id="itinerary" class="itinerary" aria-labelledby="itinerary-title">
       <div class="section-heading">
-        <div>
-          <h2 id="itinerary-title">逐日行程</h2>
-          <p>车程按正常路况估算，另外留出管制等待、换驾、吃饭和休息时间。</p>
-        </div>
+        <h2 id="itinerary-title">逐日行程</h2>
         <div class="filters" role="group" aria-label="筛选行程" id="filters" hidden>
           <button type="button" data-filter="all" aria-pressed="true">全部</button>
           <button type="button" data-filter="tibet" aria-pressed="false">藏东段</button>
@@ -91,11 +109,11 @@
           <div class="key-times">
             <h3 id="key-title">关键时间</h3>
             <dl>
-              <div><dt>12.29 <span>11:30</span></dt><dd>拉萨取车</dd></div>
-              <div class="key-controlled"><dt>12.30</dt><dd>从波密进墨脱</dd></div>
-              <div><dt>01.08 <span>下午至晚间</span></dt><dd>南涧见朋友，当晚住南涧</dd></div>
-              <div><dt>01.09 <span>下午至傍晚</span></dt><dd>曲靖留约 2–3 小时接待</dd></div>
-              <div><dt>01.10 <span>11:30</span></dt><dd>昆明站还车</dd></div>
+              <div><dt>12.29 <span>11:30</span></dt><dd><a href="#d-1229">拉萨取车</a></dd></div>
+              <div class="key-controlled"><dt>12.30</dt><dd><a href="#d-1230">从波密进墨脱</a></dd></div>
+              <div><dt>01.08 <span>下午至晚间</span></dt><dd><a href="#d-0108">南涧见朋友</a></dd></div>
+              <div><dt>01.09 <span>下午至傍晚</span></dt><dd><a href="#d-0109">曲靖接待约 2–3 小时</a></dd></div>
+              <div><dt>01.10 <span>11:30</span></dt><dd><a href="#d-0110">昆明站还车</a></dd></div>
             </dl>
             <a class="text-link" href="#backup">查看墨脱延误备选</a>
           </div>
@@ -108,67 +126,76 @@
             </div>
             <ol class="day-list">
               <li id="d-1229" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2026-12-29">12.29<span>周二</span></time>
-                    <span class="day-label"><strong>拉萨 → 林芝</strong><small>11:30 取车 · 宿林芝八一</small></span>
-                    <span class="drive-time">4.5–5.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 400 公里，走 G4218 拉林高等级公路。取车时登记三名司机，确认防滑链适配与跨省救援范围。抵达八一后补给，核实隔天色季拉山和扎墨公路的放行情况。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2026-12-29"><strong>29</strong><span>12 月 · 周二</span></time>
+                  <div><h4>拉萨 → 林芝</h4><p class="day-meta"><span>11:30 取车</span><span>约 400 公里</span><span>宿林芝八一</span></p></div>
+                  <span class="drive-time"><strong>4.5–5.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">沿途</span><div><strong>尼洋河谷</strong><p>经工布江达，沿尼洋河谷过多布特大桥。</p></div></li>
+                  <li><span class="sight-type">绕行</span><div><strong>秀巴古堡</strong><p>天色尚早且景区开放时，可下高速短停。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>走 G4218。取车时登记三名司机，抵达八一后补给，确认次日色季拉山路况和扎墨公路放行时间。</p></details>
               </li>
               <li id="d-1230" class="day day-controlled">
-                <details open>
-                  <summary>
-                    <time datetime="2026-12-30">12.30<span>周三</span></time>
-                    <span class="day-label"><strong>林芝 → 波密 → 墨脱</strong><small>双号进县 · 宿墨脱县城</small></span>
-                    <span class="drive-time">8–10 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail">
-                    <p>约 350 公里。走 G318 经色季拉山、鲁朗、通麦到波密，再接 G559 扎墨公路。出发前核实当天检查站的最晚放行时间，在路况允许时尽早出发。安排在波密加油、补给和换驾，给扎墨公路单独留 3.5–5 小时。</p>
-                    <p>遇冰雪或错过放行就留宿波密，按备选方案处理。</p>
-                  </div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2026-12-30"><strong>30</strong><span>12 月 · 周三</span></time>
+                  <div><h4>林芝 → 波密 → 墨脱</h4><p class="day-meta"><span class="day-priority">双号进县</span><span>约 350 公里</span><span>宿墨脱县城</span></p></div>
+                  <span class="drive-time"><strong>8–10</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">可选</span><div><strong>色季拉山观景台 / 鲁朗林海</strong><p>视野好可远望南迦巴瓦。进县时间有余量时择一短停。</p></div></li>
+                  <li><span class="sight-type">沿途</span><div><strong>扎墨公路 · 嘎隆拉隧道</strong><p>过隧道后一路下到贡日村一带，沿途看雪线和峡谷。</p></div></li>
+                </ul>
+                <details class="day-logistics" open><summary>放行与换驾</summary><p>核实检查站最晚放行时间，走 G318 到波密加油换驾，再走 G559。扎墨公路单独留 3.5–5 小时，错过放行就住波密，走 <a href="#backup">墨脱备选方案</a>。</p></details>
               </li>
               <li id="d-1231" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2026-12-31">12.31<span>周四</span></time>
-                    <span class="day-label"><strong>墨脱 → 波密</strong><small>单号出县 · 宿波密</small></span>
-                    <span class="drive-time">3.5–5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 117 公里。若放行时间宽裕，早餐后在墨脱县城短逛，再经扎墨公路出县。12 月 31 日与 1 月 1 日按常规都是出县日，遇临时管制以现场通告为准。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2026-12-31"><strong>31</strong><span>12 月 · 周四</span></time>
+                  <div><h4>墨脱 → 波密</h4><p class="day-meta"><span>单号出县</span><span>约 117 公里</span><span>宿波密</span></p></div>
+                  <span class="drive-time"><strong>3.5–5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">上午</span><div><strong>莲花公园、莲花书屋</strong><p>出县前在县城步行，适合早餐后去。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>海市蜃楼观景台</strong><p>出县前时间宽裕再去，可俯瞰县城和雅鲁藏布江。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>沿 G559 返回波密。按常规 12 月 31 日和 1 月 1 日都是出县日，先看当天放行时段。</p></details>
               </li>
               <li id="d-0101" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-01">01.01<span>周五</span></time>
-                    <span class="day-label"><strong>波密 → 然乌 → 八宿</strong><small>沿 G318 向东 · 宿八宿</small></span>
-                    <span class="drive-time">4–5.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 220 公里。路况合适就在然乌湖有正规停车位的地点停一下。重点核实然乌至八宿之间安久拉山的冰雪路况，下午到八宿后补给。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-01"><strong>01</strong><span>1 月 · 周五</span></time>
+                  <div><h4>波密 → 然乌 → 八宿</h4><p class="day-meta"><span>约 220 公里</span><span>宿八宿</span></p></div>
+                  <span class="drive-time"><strong>4–5.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">沿途</span><div><strong>松宗镇 · 盔甲山</strong><p>经松宗镇，沿 G318 看成排的山峰。</p></div></li>
+                  <li><span class="sight-type">短停</span><div><strong>然乌湖</strong><p>在然乌镇附近找正规停车点，看湖面与雪山。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>沿 G318 向东。离开然乌前核实安久拉山冰雪路况，抵达八宿后补给。</p></details>
               </li>
               <li id="d-0102" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-02">01.02<span>周六</span></time>
-                    <span class="day-label"><strong>八宿 → 邦达 → 左贡</strong><small>怒江七十二拐、业拉山 · 宿左贡</small></span>
-                    <span class="drive-time">4–5.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 200 公里。把怒江七十二拐和业拉山放在白天，提前在城区或服务点换驾。过业拉山后经邦达到左贡。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-02"><strong>02</strong><span>1 月 · 周六</span></time>
+                  <div><h4>八宿 → 邦达 → 左贡</h4><p class="day-meta"><span>约 200 公里</span><span>宿左贡</span></p></div>
+                  <span class="drive-time"><strong>4–5.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">沿途</span><div><strong>怒江峡谷、七十二拐</strong><p>过怒江桥后沿盘山路上业拉山，有开放的观景停车区再停。</p></div></li>
+                  <li><span class="sight-type">沿途</span><div><strong>邦达草原</strong><p>过业拉山后，经邦达镇看高原河谷和草甸。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>白天通过业拉山和七十二拐，在八宿或途中服务点换驾。</p></details>
               </li>
               <li id="d-0103" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-03">01.03<span>周日</span></time>
-                    <span class="day-label"><strong>左贡 → 芒康 → 盐井</strong><small>G318 转 G214 · 宿盐井</small></span>
-                    <span class="drive-time">6–8 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 270 公里。经东达山方向到芒康，再走 G214 下到盐井。若东达山或芒康以南放行延误，优先住芒康，隔天按实际情况调整。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-03"><strong>03</strong><span>1 月 · 周日</span></time>
+                  <div><h4>左贡 → 芒康 → 盐井</h4><p class="day-meta"><span>约 270 公里</span><span>宿盐井</span></p></div>
+                  <span class="drive-time"><strong>6–8</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">沿途</span><div><strong>东达山</strong><p>跨过雪线和高山垭口，随车看山景。</p></div></li>
+                  <li><span class="sight-type">到达后</span><div><strong>盐井古盐田</strong><p>赶在天黑前到盐井的话，去澜沧江边看一层层的晒盐台。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>沿 G318 至芒康，再走 G214 到盐井。遇东达山或芒康以南放行延误，可改住芒康。</p></details>
               </li>
             </ol>
           </section>
@@ -179,77 +206,91 @@
             </div>
             <ol class="day-list">
               <li id="d-0104" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-04">01.04<span>周一</span></time>
-                    <span class="day-label"><strong>盐井 → 德钦 → 香格里拉</strong><small>经奔子栏 · 宿香格里拉</small></span>
-                    <span class="drive-time">5.5–7 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 300 公里，主走 G214。能见度和时间合适再在飞来寺短停，午后继续经奔子栏前往香格里拉，给山路留余量。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-04"><strong>04</strong><span>1 月 · 周一</span></time>
+                  <div><h4>盐井 → 德钦 → 香格里拉</h4><p class="day-meta"><span>约 300 公里</span><span>宿香格里拉</span></p></div>
+                  <span class="drive-time"><strong>5.5–7</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">短停</span><div><strong>飞来寺观景台</strong><p>天晴可看梅里雪山与卡瓦格博峰。</p></div></li>
+                  <li><span class="sight-type">沿途</span><div><strong>奔子栏 · 金沙江河谷</strong><p>沿 G214 顺河谷走，可在奔子栏休息。</p></div></li>
+                  <li><span class="sight-type">到达后</span><div><strong>独克宗古城 · 月光广场</strong><p>抵达香格里拉后，晚饭前后步行一圈。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>沿 G214 经白马雪山隧道、奔子栏入城。留足山路用时，飞来寺看天气和到达时间。</p></details>
               </li>
               <li id="d-0105" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-05">01.05<span>周二</span></time>
-                    <span class="day-label"><strong>香格里拉 → 丽江</strong><small>下午逛古城 · 宿丽江</small></span>
-                    <span class="drive-time">2–3 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 170 公里，走香丽高速。午前或中午到丽江就能留出整个下午和晚上，古城与束河可选一处慢慢逛。住宿优先选便于停车的位置。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-05"><strong>05</strong><span>1 月 · 周二</span></time>
+                  <div><h4>香格里拉 → 丽江</h4><p class="day-meta"><span>约 170 公里</span><span>宿丽江</span></p></div>
+                  <span class="drive-time"><strong>2–3</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">绕行</span><div><strong>上虎跳峡</strong><p>需下高速。想进峡谷的话给往返和步行多留时间。</p></div></li>
+                  <li><span class="sight-type">到达后</span><div><strong>大研古城 · 四方街、狮子山</strong><p>下午逛街巷，天色好就上狮子山看古城屋顶。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>束河古镇</strong><p>想慢逛纳西村落，可与大研二选一。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>走香丽高速，主计划中午前后到丽江。选方便停车的住宿，步行进古城。</p></details>
               </li>
               <li id="d-0106" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-06">01.06<span>周三</span></time>
-                    <span class="day-label"><strong>丽江 → 大理</strong><small>古城或洱海选一处 · 宿大理</small></span>
-                    <span class="drive-time">2.5–3.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 170 公里。午后留给大理古城或洱海近岸一带。隔天要向西去芒市，住在停车和上高速都方便的位置。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-06"><strong>06</strong><span>1 月 · 周三</span></time>
+                  <div><h4>丽江 → 大理</h4><p class="day-meta"><span>约 170 公里</span><span>宿大理</span></p></div>
+                  <span class="drive-time"><strong>2.5–3.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">可选</span><div><strong>喜洲古镇</strong><p>若走洱海西岸，可停下来逛白族民居和街巷。</p></div></li>
+                  <li><span class="sight-type">到达后</span><div><strong>龙龛古渡 · 洱海生态廊道</strong><p>把车停在廊道外，下午沿湖步行。</p></div></li>
+                  <li><span class="sight-type">傍晚</span><div><strong>大理古城</strong><p>和洱海择一留足时间，住古城附近也可晚饭后逛。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>上午从丽江出发。隔天向西去芒市，选停车和上高速方便的住宿。</p></details>
               </li>
               <li id="d-0107" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-07">01.07<span>周四</span></time>
-                    <span class="day-label"><strong>大理 → 芒市</strong><small>经保山、龙陵 · 宿芒市</small></span>
-                    <span class="drive-time">4.5–5.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 330 公里，主走 G56 杭瑞高速。上午出发，下午抵达后可去勐焕大金塔附近走走，把晚餐留在芒市。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-07"><strong>07</strong><span>1 月 · 周四</span></time>
+                  <div><h4>大理 → 芒市</h4><p class="day-meta"><span>约 330 公里</span><span>宿芒市</span></p></div>
+                  <span class="drive-time"><strong>4.5–5.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">到达后</span><div><strong>勐焕大金塔、勐焕银塔</strong><p>两塔都在雷牙让山一带，下午择一登高看芒市。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>树包塔</strong><p>市区短逛时，看看被树根围住的老佛塔。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>上午走 G56，经保山和龙陵。下午到芒市，晚饭留在城里。</p></details>
               </li>
               <li id="d-0108" class="day day-visit">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-08">01.08<span>周五</span></time>
-                    <span class="day-label"><strong>芒市 → 南涧</strong><small>下午和晚上留给朋友 · 宿南涧</small></span>
-                    <span class="drive-time">5.5–7 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>约 420 公里，经保山向东，导航到南涧县城。早上从芒市出发，目标下午抵达。把见面约在下午后段或晚餐，住南涧，见完朋友就地休息。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-08"><strong>08</strong><span>1 月 · 周五</span></time>
+                  <div><h4>芒市 → 南涧</h4><p class="day-meta"><span class="day-priority">下午和晚上见朋友</span><span>约 420 公里</span><span>宿南涧</span></p></div>
+                  <span class="drive-time"><strong>5.5–7</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">可选</span><div><strong>南涧土林</strong><p>抵达早、有余量再去看土柱和沟壑。</p></div></li>
+                  <li><span class="sight-type">到达后</span><div><strong>得胜河彝族文化长廊</strong><p>想在县城就近走走，可沿河散步。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>行车安排</summary><p>早上从芒市出发，经保山向东。按下午抵达约见面或晚餐，晚上住南涧。</p></details>
               </li>
               <li id="d-0109" class="day day-visit">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-09">01.09<span>周六</span></time>
-                    <span class="day-label"><strong>南涧 → 曲靖 → 昆明</strong><small>曲靖下午见队友 · 主计划宿昆明</small></span>
-                    <span class="drive-time">7.5–9.5 小时</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail">
-                    <p>合计约 610 公里。早点离开南涧，先开约 6–7 小时到曲靖，留约 2–3 小时给队友接待，可安排下午茶或早一点的晚餐。路况和体力合适时，接着开约 1.5–2.5 小时，夜宿昆明。</p>
-                    <p>若聚餐较晚，可在确认次晨昆曲高速路况和还车时间有把握后住曲靖。次日约 07:00 出发，目标 10:00 前到昆明站，给交接留出约 1.5 小时。</p>
-                  </div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-09"><strong>09</strong><span>1 月 · 周六</span></time>
+                  <div><h4>南涧 → 曲靖 → 昆明</h4><p class="day-meta"><span class="day-priority">曲靖停 2–3 小时</span><span>约 610 公里</span><span>主计划宿昆明</span></p></div>
+                  <span class="drive-time"><strong>7.5–9.5</strong> 小时</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">短停</span><div><strong>曲靖南城门、糖行街</strong><p>接待安排有余量时，饭前后沿城墙和老街走走。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>珠江源广场</strong><p>如果约在麒麟城区，可就近散步。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>接待与住宿</summary><p>早上离开南涧，约 6–7 小时到曲靖。约下午茶或早点吃晚饭，再开约 1.5–2.5 小时回昆明。</p><p>若聚餐较晚、次晨昆曲高速路况稳定，可住曲靖。次日约 07:00 出发，目标 10:00 前到昆明站。</p></details>
               </li>
               <li id="d-0110" class="day">
-                <details>
-                  <summary>
-                    <time datetime="2027-01-10">01.10<span>周日</span></time>
-                    <span class="day-label"><strong>昆明站还车</strong><small>11:30 交车 · 建议提前到</small></span>
-                    <span class="drive-time">市区交接</span><span class="chevron" aria-hidden="true"></span>
-                  </summary>
-                  <div class="day-detail"><p>主计划从昆明市区出发，预留加油、找停车点和验车的时间。具体交车点以团队掌握的订单为准。</p></div>
-                </details>
+                <div class="day-head">
+                  <time datetime="2027-01-10"><strong>10</strong><span>1 月 · 周日</span></time>
+                  <div><h4>昆明站还车</h4><p class="day-meta"><span>加油、验车后交接</span></p></div>
+                  <span class="drive-time"><strong>11:30</strong> 交车</span>
+                </div>
+                <ul class="day-sights" aria-label="当日看点">
+                  <li><span class="sight-type">还车后</span><div><strong>昆明老街 · 文明街</strong><p>下一段行程有空档，可到老街午饭、逛巷子。</p></div></li>
+                  <li><span class="sight-type">还车后</span><div><strong>翠湖公园</strong><p>市区有空档时，可去翠湖沿水散步。</p></div></li>
+                </ul>
+                <details class="day-logistics"><summary>还车安排</summary><p>主计划从昆明市区出发，按队内订单上的地点提前到，留出加油、停车和验车时间。</p></details>
               </li>
             </ol>
           </section>
@@ -276,18 +317,43 @@
           <p>墨脱往返按 G559 走。G219 察隅方向的新改扩建路段需等正式开放通告。</p>
         </div>
       </div>
-      <div class="sources">
-        <h3>路况与通行依据</h3>
+      <details id="sources" class="sources">
+        <summary>路况、景点资料与照片来源</summary>
+        <h3>路况</h3>
         <ul>
           <li><a href="https://wlt.xizang.gov.cn/xwzx_69/wlyw/dsdt/202106/t20210607_246219.html">扎墨公路跨月通行规则</a></li>
-          <li><a href="https://wlt.xizang.gov.cn/xccx/lytg/202604/t20260414_534824.html">墨脱文旅行车参考</a></li>
+          <li><a href="https://wlt.xizang.gov.cn/xccx/lytg/202604/t20260414_534824.html">扎墨公路参考车程</a></li>
           <li><a href="https://www.motuo.gov.cn/mtx/c101900/202604/c1ae21d79ee34e20be14763485d71d2a.shtml">G219 墨脱至察隅通告</a></li>
           <li><a href="https://gat.xizang.gov.cn/xwzx_3233/jfts_212/202001/t20200106_168847.html">川藏线冬季冰雪路段</a></li>
           <li><a href="https://www.diqing.gov.cn/xwzx/dqyw/202610/20261012_246090.html">香丽高速资料</a></li>
           <li><a href="https://jtyst.yn.gov.cn/html/2025/meitijujiao_0603/3134270.html">宾南高速资料</a></li>
         </ul>
-        <p>计划核对于 <time datetime="2026-12-02">2026 年 12 月 2 日</time>。出行日期的放行和天气以临近通告为准。</p>
-      </div>
+        <h3>景点</h3>
+        <ul>
+          <li><a href="https://www.xizang.gov.cn/xwzx_406/qxxw/202512/t20251210_513343.html">尼洋河谷与工布江达</a></li>
+          <li><a href="https://www.bayiqu.gov.cn/byq/zjby/202510/c48437aa43ab4cafaf591d9d6b39aab7.shtml">鲁朗林海</a></li>
+          <li><a href="https://wlt.xizang.gov.cn/xccx/lytg/202605/t20260515_540370.html">墨脱县城游览</a></li>
+          <li><a href="https://bomi.gov.cn/bmx/newxz/202012/1af66561df114d9eb4344e2906c3ce47.shtml">松宗镇与盔甲山</a></li>
+          <li><a href="https://www.changdu.gov.cn/cdrmzf/c100359/202409/cb1f3d6699c841699494c7c3beb4412a.shtml">然乌湖与怒江七十二拐</a></li>
+          <li><a href="https://mangkang.changdu.gov.cn/mkx/c105860/202603/864b47d80c2e4b4b870c54a45d5872d9.shtml">芒康古盐田</a></li>
+          <li><a href="https://www.ynxc.gov.cn/uploadfile/s61/2024/0419/20240419095132272.pdf#page=3">飞来寺与独克宗古城</a></li>
+          <li><a href="https://diqing.gov.cn/zfxxgk_dqzzf_zwhhlyj/fdzdgknr/zdmslyxx/lysczxhfwzl/jiudianjingqudengjipingdingxinxi/202311/20231129_199648.html">迪庆景区名录</a></li>
+          <li><a href="https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&amp;id=35076">丽江古城</a></li>
+          <li><a href="https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html">喜洲和大理古城</a></li>
+          <li><a href="https://tyj.yn.gov.cn/tyzx/zsty/202209/t20220905_3418055.html">洱海生态廊道</a></li>
+          <li><a href="https://www.ynxc.gov.cn/html/2026/ggzslm_0715/3035674.html">芒市金塔与银塔</a></li>
+          <li><a href="https://wcb.yn.gov.cn/html/2019/tjhhczymysynmlxfhh_1111/50624.html">南涧得胜河</a></li>
+          <li><a href="https://www.qjdwgk.gov.cn/content/202608/18/c766515.html">曲靖南城门与糖行街</a></li>
+          <li><a href="https://www.ynxc.gov.cn/html/2025/zsdt_1201/3030892.html">昆明老街与翠湖</a></li>
+        </ul>
+        <h3>照片</h3>
+        <ul class="photo-credits">
+          <li><a href="https://commons.wikimedia.org/wiki/File:%E7%84%B6%E4%B9%8C%E6%B9%96_2013_(9527239709).jpg">然乌湖</a> · 邢福君 · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Meili_Snow_Mountain,_Deqin_County,_Yunnan.jpg">梅里雪山</a> · Kevin Poh · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_Old-town-03.jpg">大研古城</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Erhai_Lake_%26_Cangshan.jpg">洱海</a> · 钉钉 · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        </ul>
+      </details>
     </section>
   </main>
 
