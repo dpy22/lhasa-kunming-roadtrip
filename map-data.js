@@ -55,7 +55,7 @@ const tripMapData = {
     "jiangxi": {"name":"江西会馆","coords":[26.418139,103.295028],"kind":"sight","note":"二道巷"},
     "shui": {"name":"水城扩红文化生态园","coords":[26.43778,103.26694],"kind":"sight","note":"梨园与纪念馆"},
     "nianhu": {"name":"念湖 · 大桥乡","coords":[26.690406,103.308442],"kind":"sight","note":"可选观鸟"},
-    "qujing": {"name":"曲靖","coords":[25.493642,103.794308],"kind":"stop","note":"聚餐、住宿"},
+    "qujing": {"name":"曲靖","coords":[25.493642,103.794308],"kind":"stop","note":"住宿"},
     "southgate": {"name":"曲靖南城门、糖行街","coords":[25.486177,103.795945],"kind":"sight","note":"城墙老街片区"},
     "fountain": {"name":"珠江源广场","coords":[25.495415,103.795145],"kind":"sight","note":"市区短停"},
     "station": {"name":"昆明站","coords":[25.018662,102.720287],"kind":"stop","note":"11:30 还车"},
