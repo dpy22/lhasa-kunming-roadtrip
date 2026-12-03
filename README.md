@@ -8,6 +8,14 @@
 
 本地可直接打开 `index.html`。也可以在本目录运行 `python3 -m http.server 8000`，再打开 [本地预览](http://localhost:8000)。GitHub Pages 从 `main` 分支根目录发布，推送后会更新共享链接。
 
+## 地图
+
+[路线地图](https://dpy22.github.io/lhasa-kunming-roadtrip/#map) 可切换全程和逐日视图。各日使用的点位和道路路径在 `map-data.js`，坐标为 WGS84，顺序为纬度、经度。市区住宿和河谷等范围用代表点标出，选停景点单独标记。
+
+- 道路和多数点位来自 OpenStreetMap。路线按行程经停地核对。[地图数据](https://www.openstreetmap.org/copyright) · [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/) · [BRouter](https://github.com/abrensch/brouter) · [Project OSRM](https://project-osrm.org/)
+- 高程数据获取于 2026 年 12 月 3 日，河湖为公共领域数据。[Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) · [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)
+- 地图组件使用随仓库发布的 Leaflet 1.9.4。[Leaflet 许可](assets/leaflet/LICENSE)
+
 ## 素材
 
 封面的 `assets/snow-road.webp` 和 `assets/snow-road-mobile.webp` 由内置 ImageGen 生成。标题字体是 Noto Serif SC 字符子集，许可见 [字体许可证](assets/OFL-Noto-Serif-SC.txt)。

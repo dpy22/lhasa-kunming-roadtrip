@@ -28,9 +28,10 @@ for (const button of filterButtons) {
   button.addEventListener("click", () => setFilter(button.dataset.filter));
 }
 
-for (const link of document.querySelectorAll('a[href^="#d-"]')) {
-  link.addEventListener("click", () => revealDay(link.hash));
-}
+document.addEventListener("click", (event) => {
+  const link = event.target.closest('a[href^="#d-"]');
+  if (link) revealDay(link.hash);
+}, { capture: true });
 window.addEventListener("hashchange", () => revealDay(window.location.hash));
 revealDay(window.location.hash);
 

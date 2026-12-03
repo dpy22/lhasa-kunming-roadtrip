@@ -6,8 +6,13 @@
   <meta name="description" content="拉萨到昆明的自驾路线、逐日车程、沿途景点和住宿安排。">
   <meta name="theme-color" content="#f7f6ef">
   <title>拉萨到昆明｜滇藏自驾路书</title>
+  <link rel="stylesheet" href="assets/leaflet/leaflet.css">
   <link rel="stylesheet" href="styles.css?v=2">
-  <script src="app.js?v=2" defer></script>
+  <link rel="stylesheet" href="map.css">
+  <script src="app.js?v=3" defer></script>
+  <script src="assets/leaflet/leaflet.js" defer></script>
+  <script src="map-data.js" defer></script>
+  <script src="map.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -18,7 +23,7 @@
         滇藏自驾路书
       </a>
       <nav class="site-nav" aria-label="页面导航">
-        <a href="#route">路线总览</a>
+        <a href="#map">路线地图</a>
         <a href="#itinerary">逐日行程</a>
         <a href="#prepare">出发准备</a>
       </nav>
@@ -69,6 +74,38 @@
         <li class="visit"><a href="#d-0109"><time datetime="2027-01-09">01.09</time><span>曲靖</span></a></li>
         <li class="endpoint"><a href="#d-0110"><time datetime="2027-01-10">01.10</time><span>昆明</span></a></li>
       </ol>
+    </section>
+
+    <section id="map" class="trip-map-section" aria-labelledby="map-title">
+      <header class="trip-map-header">
+        <h2 id="map-title">路线地图</h2>
+        <ul class="map-legend" aria-label="图例">
+          <li><i class="map-symbol map-symbol-road" aria-hidden="true"></i>行车路线</li>
+          <li><i class="map-symbol map-symbol-stop" aria-hidden="true"></i>起终点与住宿</li>
+          <li><i class="map-symbol map-symbol-waypoint" aria-hidden="true"></i>经停</li>
+          <li><i class="map-symbol map-symbol-sight" aria-hidden="true"></i>景点</li>
+        </ul>
+      </header>
+      <div id="map-frame" class="trip-map-frame" hidden>
+        <div class="map-picker">
+          <label for="map-day">行程日期</label>
+          <select id="map-day">
+            <option value="all">全程 · 拉萨到昆明</option>
+          </select>
+        </div>
+        <div class="map-view">
+          <div id="trip-map" class="trip-map" aria-label="拉萨到昆明的行车路线和景点地图" role="region"></div>
+          <button id="map-fit" class="map-fit" type="button">查看全程</button>
+        </div>
+        <div class="map-directory">
+          <div class="map-directory-head">
+            <h3 id="map-list-title">每日路线</h3>
+            <a id="map-day-link" href="#itinerary" hidden>当日行程</a>
+          </div>
+          <ul id="map-list" aria-labelledby="map-list-title"></ul>
+        </div>
+      </div>
+      <p id="map-fallback" class="map-fallback"><a href="#itinerary">查看逐日行程</a></p>
     </section>
 
     <section class="highlights" aria-labelledby="highlights-title">
