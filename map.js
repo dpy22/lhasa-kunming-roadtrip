@@ -8,7 +8,7 @@
   const listTitle = document.querySelector("#map-list-title");
   const dayLink = document.querySelector("#map-day-link");
   const kinds = { stop: "起终点与住宿", waypoint: "经停", sight: "景点" };
-  const labels = { lhasa: "top", linzhi: "bottom", bomi: "top", medog: "bottom", basu: "top", zuogong: "right", yanjing: "left", shangrila: "left", lijiang: "right", dali: "top", mangshi: "left", nanjian: "bottom", qujing: "top", station: "bottom" };
+  const labels = { lhasa: "top", linzhi: "bottom", bomi: "top", medog: "bottom", basu: "top", zuogong: "right", yanjing: "left", shangrila: "left", lijiang: "right", dali: "top", nanjian: "bottom", kunmingvia: "top", huize: "top", qujing: "right", station: "bottom" };
   const secondaryOverviewLabels = new Set(["basu", "zuogong", "yanjing"]);
   const cards = [...document.querySelectorAll(".day")].map((card) => {
     const date = card.querySelector("time").dateTime;
@@ -83,7 +83,7 @@
     }).bindPopup(popupFor(id, point, dayId), { maxWidth: 260 });
     marker.addTo(markerLayer);
     markers.set(id, marker);
-    if (point.kind === "stop") {
+    if (point.kind === "stop" || point.short) {
       const className = dayId === "all" && secondaryOverviewLabels.has(id) ? "map-name map-name-secondary" : "map-name";
       marker.bindTooltip(point.short || point.name, { permanent: true, direction: labels[id], offset: [0, 0], className });
     } else {
@@ -162,7 +162,7 @@
       visibleBounds.extend(line.getBounds());
     }
     for (const id of pointIds) addPoint(id, dayId);
-    map.fitBounds(visibleBounds, { paddingTopLeft: [26, 37], paddingBottomRight: [26, 42], maxZoom: 11.5, animate: false });
+    map.fitBounds(visibleBounds, { paddingTopLeft: [26, 37], paddingBottomRight: [42, 42], maxZoom: 11.5, animate: false });
     showDirectory(dayId, pointIds);
   }
 

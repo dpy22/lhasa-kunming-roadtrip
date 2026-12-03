@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="拉萨到昆明的自驾路线、逐日车程、沿途景点和住宿安排。">
+  <meta name="description" content="拉萨经墨脱、丽江、大理、南涧、会泽和曲靖到昆明的自驾路线和逐日行程。">
   <meta name="theme-color" content="#f7f6ef">
   <title>拉萨到昆明｜滇藏自驾路书</title>
   <link rel="stylesheet" href="assets/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
   <link rel="stylesheet" href="map.css">
-  <script src="app.js?v=3" defer></script>
+  <script src="app.js?v=4" defer></script>
   <script src="assets/leaflet/leaflet.js" defer></script>
-  <script src="map-data.js" defer></script>
-  <script src="map.js" defer></script>
+  <script src="map-data.js?v=2" defer></script>
+  <script src="map.js?v=2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -58,7 +58,7 @@
         <h2 id="route-title">路线总览</h2>
         <ul class="trip-facts" aria-label="用车天数和里程">
           <li><strong>12</strong> 天用车</li>
-          <li>约 <strong>3,500</strong> 公里</li>
+          <li>约 <strong>3,100</strong> 公里</li>
         </ul>
       </div>
       <ol class="route-line" aria-label="主要经停点，按行驶顺序">
@@ -69,10 +69,11 @@
         <li><a href="#d-0104"><time datetime="2027-01-04">01.04</time><span>香格里拉</span></a></li>
         <li><a href="#d-0105"><time datetime="2027-01-05">01.05</time><span>丽江</span></a></li>
         <li><a href="#d-0106"><time datetime="2027-01-06">01.06</time><span>大理</span></a></li>
-        <li><a href="#d-0107"><time datetime="2027-01-07">01.07</time><span>芒市</span></a></li>
-        <li class="visit"><a href="#d-0108"><time datetime="2027-01-08">01.08</time><span>南涧</span></a></li>
+        <li class="visit"><a href="#d-0106"><time datetime="2027-01-06">01.06</time><span>南涧</span></a></li>
+        <li><a href="#d-0107"><time datetime="2027-01-07">01.07</time><span>昆明</span></a></li>
+        <li><a href="#d-0107"><time datetime="2027-01-07">01.07</time><span>会泽</span></a></li>
         <li class="visit"><a href="#d-0109"><time datetime="2027-01-09">01.09</time><span>曲靖</span></a></li>
-        <li class="endpoint"><a href="#d-0110"><time datetime="2027-01-10">01.10</time><span>昆明</span></a></li>
+        <li class="endpoint"><a href="#d-0110"><time datetime="2027-01-10">01.10</time><span>昆明站</span></a></li>
       </ol>
     </section>
 
@@ -147,7 +148,8 @@
             <dl>
               <div><dt>12.29 <span>11:30</span></dt><dd><a href="#d-1229">拉萨取车</a></dd></div>
               <div class="key-controlled"><dt>12.30</dt><dd><a href="#d-1230">从波密进墨脱</a></dd></div>
-              <div><dt>01.08 <span>下午至晚间</span></dt><dd><a href="#d-0108">南涧见朋友</a></dd></div>
+              <div><dt>01.06 <span>晚间</span></dt><dd><a href="#d-0106">南涧见朋友、住宿</a></dd></div>
+              <div><dt>01.08 <span>全天</span></dt><dd><a href="#d-0108">会泽古城、水城村</a></dd></div>
               <div><dt>01.09 <span>下午至晚间</span></dt><dd><a href="#d-0109">曲靖聚餐、住宿</a></dd></div>
               <div><dt>01.10 <span>11:30</span></dt><dd><a href="#d-0110">昆明站还车</a></dd></div>
             </dl>
@@ -267,54 +269,54 @@
                 </ul>
                 <details class="day-logistics"><summary>行车安排</summary><p>走香丽高速，主计划中午前后到丽江。选方便停车的住宿，步行进古城。</p></details>
               </li>
-              <li id="d-0106" class="day">
+              <li id="d-0106" class="day day-visit">
                 <div class="day-head">
                   <time datetime="2027-01-06"><strong>06</strong><span>1 月 · 周三</span></time>
-                  <div><h4>丽江 → 大理</h4><p class="day-meta"><span>约 170 公里</span><span>宿大理</span></p></div>
-                  <span class="drive-time"><strong>2.5–3.5</strong> 小时</span>
+                  <div><h4>丽江 → 大理 → 南涧</h4><p class="day-meta"><span class="day-priority">晚饭见朋友</span><span>约 260 公里</span><span>宿南涧</span></p></div>
+                  <span class="drive-time"><strong>4–5</strong> 小时</span>
                 </div>
                 <ul class="day-sights" aria-label="当日看点">
-                  <li><span class="sight-type">可选</span><div><strong>喜洲古镇</strong><p>若走洱海西岸，可停下来逛白族民居和街巷。</p></div></li>
-                  <li><span class="sight-type">到达后</span><div><strong>龙龛古渡 · 洱海生态廊道</strong><p>把车停在廊道外，下午沿湖步行。</p></div></li>
-                  <li><span class="sight-type">傍晚</span><div><strong>大理古城</strong><p>和洱海择一留足时间，住古城附近也可晚饭后逛。</p></div></li>
+                  <li><span class="sight-type">午间</span><div><strong>大理古城</strong><p>午饭后逛古城，或改去龙龛古渡看洱海。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>南涧土林</strong><p>若下午抵达较早，可以停一下看土柱和沟壑。</p></div></li>
+                  <li><span class="sight-type">傍晚</span><div><strong>得胜河彝族文化长廊</strong><p>见面前后可在县城沿河走走。</p></div></li>
                 </ul>
-                <details class="day-logistics"><summary>行车安排</summary><p>上午从丽江出发。隔天向西去芒市，选停车和上高速方便的住宿。</p></details>
+                <details class="day-logistics"><summary>行车安排</summary><p>早上离开丽江，在大理留出午饭和散步时间。下午开去南涧，晚饭和晚上的时间留给朋友。</p></details>
               </li>
               <li id="d-0107" class="day">
                 <div class="day-head">
                   <time datetime="2027-01-07"><strong>07</strong><span>1 月 · 周四</span></time>
-                  <div><h4>大理 → 芒市</h4><p class="day-meta"><span>约 330 公里</span><span>宿芒市</span></p></div>
-                  <span class="drive-time"><strong>4.5–5.5</strong> 小时</span>
+                  <div><h4>南涧 → 昆明 → 会泽</h4><p class="day-meta"><span>昆明午饭</span><span>约 550 公里</span><span>宿会泽</span></p></div>
+                  <span class="drive-time"><strong>6.5–8</strong> 小时</span>
                 </div>
                 <ul class="day-sights" aria-label="当日看点">
-                  <li><span class="sight-type">到达后</span><div><strong>勐焕大金塔、勐焕银塔</strong><p>两塔都在雷牙让山一带，下午择一登高看芒市。</p></div></li>
-                  <li><span class="sight-type">可选</span><div><strong>树包塔</strong><p>市区短逛时，看看被树根围住的老佛塔。</p></div></li>
+                  <li><span class="sight-type">午间</span><div><strong>昆明北市区</strong><p>进城吃午饭，休息后再出发。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>黑龙潭公园</strong><p>到昆明早的话，可在龙泉路一带顺路走一段，看看冬梅。</p></div></li>
                 </ul>
-                <details class="day-logistics"><summary>行车安排</summary><p>上午走 G56，经保山和龙陵。下午到芒市，晚饭留在城里。</p></details>
+                <details class="day-logistics"><summary>行车安排</summary><p>约 08:00 从南涧出发，走约 340 公里到昆明北市区。午饭后走 G85 约 210 公里，傍晚到会泽县城。</p></details>
               </li>
-              <li id="d-0108" class="day day-visit">
+              <li id="d-0108" class="day">
                 <div class="day-head">
                   <time datetime="2027-01-08"><strong>08</strong><span>1 月 · 周五</span></time>
-                  <div><h4>芒市 → 南涧</h4><p class="day-meta"><span class="day-priority">下午和晚上见朋友</span><span>约 420 公里</span><span>宿南涧</span></p></div>
-                  <span class="drive-time"><strong>5.5–7</strong> 小时</span>
+                  <div><h4>会泽县内</h4><p class="day-meta"><span class="day-priority">全天留在会泽</span><span>宿会泽</span></p></div>
+                  <span class="drive-time"><strong>县城短途</strong></span>
                 </div>
                 <ul class="day-sights" aria-label="当日看点">
-                  <li><span class="sight-type">可选</span><div><strong>南涧土林</strong><p>抵达早、有余量再去看土柱和沟壑。</p></div></li>
-                  <li><span class="sight-type">到达后</span><div><strong>得胜河彝族文化长廊</strong><p>想在县城就近走走，可沿河散步。</p></div></li>
+                  <li><span class="sight-type">上午</span><div><strong>会泽古城 · 江西会馆</strong><p>沿东街和二道巷走，给会馆和古城午饭留足时间。</p></div></li>
+                  <li><span class="sight-type">下午</span><div><strong>水城扩红文化生态园</strong><p>去城西北的水城村，在梨园和纪念馆一带走走。</p></div></li>
+                  <li><span class="sight-type">可选</span><div><strong>念湖 · 大桥乡</strong><p>路况合适且观鸟点开放时，可改去念湖看越冬候鸟，往返留约 2 小时车程。</p></div></li>
                 </ul>
-                <details class="day-logistics"><summary>行车安排</summary><p>早上从芒市出发，经保山向东。按下午抵达约见面或晚餐，晚上住南涧。</p></details>
               </li>
               <li id="d-0109" class="day day-visit">
                 <div class="day-head">
                   <time datetime="2027-01-09"><strong>09</strong><span>1 月 · 周六</span></time>
-                  <div><h4>南涧 → 曲靖</h4><p class="day-meta"><span class="day-priority">晚上聚餐</span><span>约 470 公里</span><span>宿曲靖</span></p></div>
-                  <span class="drive-time"><strong>6–7</strong> 小时</span>
+                  <div><h4>会泽 → 曲靖</h4><p class="day-meta"><span class="day-priority">晚上聚餐</span><span>约 170 公里</span><span>宿曲靖</span></p></div>
+                  <span class="drive-time"><strong>2.5–3</strong> 小时</span>
                 </div>
                 <ul class="day-sights" aria-label="当日看点">
                   <li><span class="sight-type">短停</span><div><strong>曲靖南城门、糖行街</strong><p>下午到曲靖后，有空可以沿城墙和老街走走。</p></div></li>
                   <li><span class="sight-type">可选</span><div><strong>珠江源广场</strong><p>如果约在麒麟城区，可就近散步。</p></div></li>
                 </ul>
-                <details class="day-logistics"><summary>接待与住宿</summary><p>早上从南涧出发，下午到曲靖。晚饭和晚上的时间留给队友接待，当晚住曲靖。</p></details>
+                <details class="day-logistics"><summary>接待与住宿</summary><p>上午从会泽出发，走 G85 和沾会高速。下午到曲靖见队友，晚上聚餐后住一晚。</p></details>
               </li>
               <li id="d-0110" class="day">
                 <div class="day-head">
@@ -348,8 +350,8 @@
         <div class="backup" id="backup" aria-labelledby="backup-title">
           <h3 id="backup-title">墨脱延误时</h3>
           <p><strong>30 日进不去</strong>就留在波密。按常规，12 月 31 日和 1 月 1 日都只出县，下一组是 <strong>1 月 2 日进、1 月 3 日出</strong>。等交通通告确认后再改住宿。</p>
-          <p><strong>若 1 月 1 日出县</strong>，藏东段各顺延一天。把丽江改成 1 月 6 日短停，当晚到大理。1 月 7 日起可接回原计划。</p>
-          <p><strong>若 1 月 3 日才出县</strong>，优先争取把还车顺延 2–3 天，给南涧和曲靖各留一晚。还车锁定时，丽江和大理可改短停，再按实际放行重排行车日。</p>
+          <p><strong>若 1 月 1 日出县</strong>，各站顺延一天。6 日住丽江，7 日晚在南涧见朋友，8 日经昆明到会泽。9 日上午逛会泽古城，下午去曲靖。</p>
+          <p><strong>若 1 月 3 日才出县</strong>，先确认能否把还车延至 1 月 13 日，再按放行日期调整后半程。</p>
           <p>墨脱往返按 G559 走。G219 察隅方向的新改扩建路段需等正式开放通告。</p>
         </div>
       </div>
@@ -363,6 +365,7 @@
           <li><a href="https://gat.xizang.gov.cn/xwzx_3233/jfts_212/202001/t20200106_168847.html">川藏线冬季冰雪路段</a></li>
           <li><a href="https://www.diqing.gov.cn/xwzx/dqyw/202610/20261012_246090.html">香丽高速资料</a></li>
           <li><a href="https://jtyst.yn.gov.cn/html/2025/meitijujiao_0603/3134270.html">宾南高速资料</a></li>
+          <li><a href="https://jtyst.yn.gov.cn/html/2019/jiaotongyaowen_1108/101107.html">沾会高速资料</a></li>
         </ul>
         <h3>景点</h3>
         <ul>
@@ -375,10 +378,13 @@
           <li><a href="https://www.ynxc.gov.cn/uploadfile/s61/2024/0419/20240419095132272.pdf#page=3">飞来寺与独克宗古城</a></li>
           <li><a href="https://diqing.gov.cn/zfxxgk_dqzzf_zwhhlyj/fdzdgknr/zdmslyxx/lysczxhfwzl/jiudianjingqudengjipingdingxinxi/202311/20231129_199648.html">迪庆景区名录</a></li>
           <li><a href="https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&amp;id=35076">丽江古城</a></li>
-          <li><a href="https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html">喜洲和大理古城</a></li>
+          <li><a href="https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html">大理古城</a></li>
           <li><a href="https://tyj.yn.gov.cn/tyzx/zsty/202209/t20220905_3418055.html">洱海生态廊道</a></li>
-          <li><a href="https://www.ynxc.gov.cn/html/2026/ggzslm_0715/3035674.html">芒市金塔与银塔</a></li>
           <li><a href="https://wcb.yn.gov.cn/html/2019/tjhhczymysynmlxfhh_1111/50624.html">南涧得胜河</a></li>
+          <li><a href="https://www.ynxc.gov.cn/html/2026/jjlb_0126/3031812.html">昆明黑龙潭公园</a></li>
+          <li><a href="https://www.ynxc.gov.cn/html/2026/dongtailunbo_0326/3033057.html">会泽古城与江西会馆</a></li>
+          <li><a href="https://www.qj.gov.cn/html/2023/xqdt2_1130/263697.html">水城扩红文化生态园</a></li>
+          <li><a href="https://lcj.yn.gov.cn/special/2025/0313/6413.html">念湖湿地</a></li>
           <li><a href="https://www.qjdwgk.gov.cn/content/202608/18/c766515.html">曲靖南城门与糖行街</a></li>
           <li><a href="https://www.ynxc.gov.cn/html/2025/zsdt_1201/3030892.html">昆明老街与翠湖</a></li>
         </ul>

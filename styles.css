@@ -206,7 +206,7 @@ time, .drive-time, .key-times dt, .trip-facts { font-variant-numeric: tabular-nu
 .trip-facts strong { color: var(--ink); font-size: 1.025rem; }
 .route-line {
   display: grid;
-  grid-template-columns: repeat(11, minmax(0, 1fr));
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   position: relative;
   list-style: none;
   margin-top: 1.15rem;
@@ -216,8 +216,8 @@ time, .drive-time, .key-times dt, .trip-facts { font-variant-numeric: tabular-nu
   content: "";
   position: absolute;
   top: 2.25rem;
-  left: calc(100% / 22);
-  right: calc(100% / 22);
+  left: calc(100% / 24);
+  right: calc(100% / 24);
   height: 1px;
   background: #a9bdae;
 }

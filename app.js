@@ -20,7 +20,8 @@ function revealDay(hash) {
 
   const phase = day.closest("[data-phase]");
   if (phase.hidden) setFilter(phase.dataset.phase);
-  day.querySelector(".day-logistics").open = true;
+  const logistics = day.querySelector(".day-logistics");
+  if (logistics) logistics.open = true;
 }
 
 filters.hidden = false;
